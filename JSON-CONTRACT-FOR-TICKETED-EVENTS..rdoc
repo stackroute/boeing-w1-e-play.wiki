@@ -1,5 +1,5 @@
 {
-  "cityName": "Bangalore",
+  "cityName": "String",
   "movies" : [
     {
       "movieName": "String",
