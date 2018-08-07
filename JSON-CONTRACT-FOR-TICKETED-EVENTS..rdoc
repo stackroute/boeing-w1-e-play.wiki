@@ -20,9 +20,10 @@
           "bookingEndDate": "Date",
           "arenaFile": "File",
           "showCount": "Integer",
-          "showsTimings":[
+          "shows":[
             {
               "time": "date",
+              "showDate": "date",
               "price":"Integer",
               "seatCapacity":"Integer",
               "seatRemaining":"Integer"
