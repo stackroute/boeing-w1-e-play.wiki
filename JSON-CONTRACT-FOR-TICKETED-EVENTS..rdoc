@@ -18,7 +18,8 @@
           "capacity": "Integer",
           "bookingStartDate": "Date",
           "bookingEndDate": "Date",
-          "ArenaFile": "File",
+          "arenaFile": "File",
+          "showCount": "Integer",
           "showsTimings":[
             {
               "time": "date",
