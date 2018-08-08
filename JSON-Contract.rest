@@ -1,209 +1,58 @@
-{
-	"$schema": "MovieEvent-model"
-	"type":"object",
-	"properties":{
-			"showId":{
-				"type":"Integer"	
-			},
-			"movieId":{
-				"type":"Integer"
-			},
-			"theaterName":{
-				"type":"String"
-			},
-			"theaterAddress":{
-				"type":"String"
-			},
-			"theaterCity":{
-				"type":"String"
-			},
-			"theaterCapacity":{
-				"type":"Integer"
-			},
-			"remainingSeats":{
-				"type":"Integer"
-			},
-			"timings":{
-				"type":"List<Date>"
-			},
-			"startDate":{
-				"type":"Date"
-			},
-			"endDate":{
-				"type":"Date"
-			},
-			"seatStruct":{
-				"type":"File"
-			}
+Movie Model:
+@Id
+private int id;
+private String name;
+private String poster;
+private String genre;
+private String language;
+private String reviews;
+private String cast;
+private String description;  
+private int rating;
+private int duration;
+private List<MovieEvent> movieEvents;
 
-}
+Movie Event Model:
+@Id
+private int movieEventId;
+private int movieId;
+private int theatreId;
+private int showCount;
+private Date bookingStartDate;
+private Date bookingEndDate;
+private List<Show> shows;
+private String city;
 
+Theatre Model:
+@Id
+private int theatreId;
+private String theatreName;
+private String theatreLocation;
+private int capacity;
+private File arenaFile;
 
-{	"$schema": "TicketedEvent-model"
-	"type":"object",
-	"properties":{
-			"id":{
-				"type":"Integer"	
-			},
-			"name":{
-				"type":"String"
-			},
-			"date":{
-				"type":"Date"
-			},
-			"time":{
-				"type":"Date"
-			},
-			"city":{
-				"type":"String"
-			},
-			"location":{
-				"type":"String"
-			},
-			"poster":{
-				"type":"String"
-			},
-			"type":{
-				"type":"String"
-			},
-			"capacity":{
-				"type":"Integer"
-			},
-			"remainingSeats":{
-				"type":"Integer"
-			},
-			"description":{
-				"type":"String"
-			},
-			"price":{
-				"type":"String"
-			},
-			"performers":{
-				"type":"String"
-			},
-			"termsAndConditions":{
-				"type":"String"
-			},
-			"notes":{
-				"type":"String"
-			}
+Show Model:
+@Id
+private int showId;
+private int price;
+private int seatRemaining;
+private Date startTime;
+private Date date;
 
-
-}
-
-
-{
-	"$schema": "RSVPEvent-model"
-	"type":"object",
-	"properties":{
-			"id":{
-				"type":"Integer"	
-			},
-			"name":{
-				"type":"String"
-			},
-			"startDate":{
-				"type":"Date"
-			},
-			"startTime":{
-				"type":"Date"
-			},
-			"endDate":{
-				"type":"Date"
-			},
-			"endTime":{
-				"type":"Date"
-			},
-			"city":{
-				"type":"String"
-			},
-			"location":{
-				"type":"String"
-			},
-			"poster":{
-				"type":"String"
-			},
-			"type":{
-				"type":"String"
-			},
-			"description":{
-				"type":"String"
-			},
-			"performers":{
-				"type":"String"
-			},
-			"termsAndConditions":{
-				"type":"String"
-			},
-			"notes":{
-				"type":"String"
-			}
-
-
-}
-
-
-
-
-{
-	"$schema": "User-model"
-	"type":"object",
-	"properties":{
-			"username":{
-				"type":"String"	
-			},
-			"password":{
-				"type":"String"
-			},
-			"fullName":{
-				"type":"String"
-			},
-			"contactNo":{
-				"type":"String"
-			},
-			"email":{
-				"type":"String"
-			},
-			"gender":{
-				"type":"String"
-			},
-			"city":{
-				"type":"String"
-			}
-}
-
-
-{
-	"$schema": "Movie-model"
-	"type":"object",
-	"properties":{
-			"id":{
-				"type":"Integer"
-			},
-			"name":{
-				"type":"String"
-			},
-			"poster":{
-				"type":"String"
-			},
-			"genre":{
-				"type":"String"
-			},
-			"language":{
-				"type":"String"
-			},
-			"reviews":{
-				"type":"String"
-			},
-			"cast":{
-				"type":"String"
-			},
-			"description":{
-				"type":"String"
-			},
-			"rating":{
-				"type":"Integer"
-			}
-}
-
-
+Ticketed Event:
+@Id
+public int id;
+public String name;
+public Date date;
+public Date time;
+public String city;
+public String location;
+public String poster;
+public String type;
+public int capacity;
+public int remainingSeats;
+public String description;
+public String price;
+public String performers;
+public String termsAndConditions;
+public String notes;
