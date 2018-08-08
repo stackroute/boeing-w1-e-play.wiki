@@ -33,7 +33,7 @@
       ]
    }
   ],
-  "ticketedEvent":{
+  "ticketedEvent":[{
     "id":"Integer", 
     "name":"String",
     "date":"Date",
@@ -50,7 +50,7 @@
     "termsAndConditions":"String",
     "notes":"String"
 
-  }
+  }]
 }
 
 
