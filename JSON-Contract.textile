@@ -1,6 +1,6 @@
 Movie Model:
 @Id
-private int id;
+private String id;
 private String name;
 private String poster;
 private String genre;
@@ -14,9 +14,9 @@ private List<MovieEvent> movieEvents;
 
 Movie Event Model:
 @Id
-private int movieEventId;
-private int movieId;
-private int theatreId;
+private String movieEventId;
+private String movieId;
+private String theatreId;
 private int showCount;
 private Date bookingStartDate;
 private Date bookingEndDate;
@@ -25,7 +25,7 @@ private String city;
 
 Theatre Model:
 @Id
-private int theatreId;
+private String theatreId;
 private String theatreName;
 private String theatreLocation;
 private int capacity;
@@ -33,7 +33,7 @@ private File arenaFile;
 
 Show Model:
 @Id
-private int showId;
+private String showId;
 private int price;
 private int seatRemaining;
 private Date startTime;
@@ -41,7 +41,7 @@ private Date date;
 
 Ticketed Event:
 @Id
-public int id;
+public String id;
 public String name;
 public Date date;
 public Date time;
@@ -57,9 +57,9 @@ public String performers;
 public String termsAndConditions;
 public String notes;
 
-Rsvp model
+Rsvp model:
 @Id
-    private int id;
+    private String id;
     private String name;
     private Date startDate;
     private Date startTime;
@@ -77,10 +77,10 @@ Rsvp model
     private boolean isCompleted;
     private List<RsvpInvitation> rsvpInvitation;
 
-invitation model
+invitation model:
 @Id
-    private int invitationId;    //unique 
-    private int EventId;        //id from Event table
+    private String invitationId;    //unique 
+    private String EventId;        //id from Event table
     private String inviteeUserName; //from user register table
     private String inviteeName;   //from user register table
     private String inviteeEmail;  //from user register table
