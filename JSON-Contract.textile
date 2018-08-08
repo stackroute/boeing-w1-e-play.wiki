@@ -86,3 +86,15 @@ invitation model:
     private String inviteeEmail;
     private String inviteePhoneNo;
     private boolean status;
+
+User Model:
+@Id
+    private String username;
+    private String password;
+    private String fullName;
+    private String contactNo;
+    private String email;
+    private String gender;
+    private String city;
+    private List<Theatre> theatres;
+
