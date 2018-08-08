@@ -1,5 +1,5 @@
 {
-  "id":"String",
+  "id":"int",
   "name":"String",
   "startDate":"Date",
   "startime":"Date",
