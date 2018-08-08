@@ -1,0 +1,28 @@
+{
+  "id":"String",
+  "name":"String",
+  "startDate":"Date",
+  "startime":"Date",
+  "endDate":"Date",
+  "startTime":"Date",
+  "city":"String",
+  "location":"String",
+  "poster":"String",
+  "type":"String",
+  "description":"String",
+  "performers":"String",
+  "termsAndConditions":"String",
+  "notes":"String",
+  "rsvpInvitation":[
+    {
+      "invitationId":"int",
+      "EventId":"int",
+      "guestUserName":"String",
+      "guestName":"String",
+      "guestEmail":"String",
+      "guestPhoneNo":"String",
+      "status":"boolean"
+    }
+    ]
+  
+}
