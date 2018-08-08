@@ -79,10 +79,10 @@ Rsvp model:
 
 invitation model:
 @Id
-    private String invitationId;    //unique 
-    private String EventId;        //id from Event table
-    private String inviteeUserName; //from user register table
-    private String inviteeName;   //from user register table
-    private String inviteeEmail;  //from user register table
-    private String inviteePhoneNo;//from user register table
+    private String invitationId;
+    private String EventId;
+    private String inviteeUserName;
+    private String inviteeName;
+    private String inviteeEmail;
+    private String inviteePhoneNo;
     private boolean status;
