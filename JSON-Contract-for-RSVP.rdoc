@@ -17,10 +17,10 @@
     {
       "invitationId":"int",
       "EventId":"int",
-      "guestUserName":"String",
-      "guestName":"String",
-      "guestEmail":"String",
-      "guestPhoneNo":"String",
+      "inviteeUserName":"String",
+      "inviteeName":"String",
+      "inviteeEmail":"String",
+      "inviteePhoneNo":"String",
       "status":"boolean"
     }
     ]
