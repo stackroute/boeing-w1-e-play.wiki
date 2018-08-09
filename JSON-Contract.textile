@@ -30,6 +30,7 @@ private String theatreName;
 private String theatreLocation;
 private int capacity;
 private File arenaFile;
+private String userId;
 
 Show Model:
 @Id
@@ -60,6 +61,7 @@ public String notes;
 Rsvp model:
 @Id
     private String id;
+    private String userId;
     private String name;
     private Date startDate;
     private Date startTime;
