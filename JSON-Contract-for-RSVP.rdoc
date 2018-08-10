@@ -1,5 +1,5 @@
 {
-  "id":"int",
+  "id":"String",
   "name":"String",
   "startDate":"Date",
   "startTime":"Date",
@@ -15,7 +15,7 @@
   "notes":"String",
   "rsvpInvitation":[
     {
-      "invitationId":"int",
+      "invitationId":"String",
       "EventId":"int",
       "inviteeUserName":"String",
       "inviteeName":"String",
