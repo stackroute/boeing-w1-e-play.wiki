@@ -1,41 +1,20 @@
 {
   "theatreId": "String",
-  "month":[
-    {
-      "monthValue":"Date",
-      "week":[
+      "row":[
         {
-          "weekValue":"Date",
-          "day":[
+          "rowId":"int",   
+          "column":[
             {
-              "date/dayName":"Date",
-              "show":[
+              "columnId": "int",  
+              "seat":[
                 {
-                  "showId":"int",
-                  "row":[
-                    {
-                      "rowId":"int",   
-                      "column":[
-                        {
-                          "columnId": "int",  
-                          "seat":[
-                            {
-                              "seatPresent":"boolean",
-                              "seatType":"String",
-                              "seatValue":"String"
-                            }
-                          ]
-                        }
-                      ],
-                      "rowScreen": "boolean"
-                    }
-                  ]
+                  "seatPresent":"boolean",
+                  "seatValue":"String"
                 }
               ]
             }
-          ]
+          ],
+          "rowScreen": "boolean"
         }
       ]
-    }
-  ]
-}
+  }
