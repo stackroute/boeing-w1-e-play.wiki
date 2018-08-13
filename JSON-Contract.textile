@@ -41,6 +41,7 @@ Show Model:
 	private Date startTime;
 	private Date date;
 	private int movieEventId;
+        private boolean status;
         private ArenaLayout layout;
 
 Ticketed Event:
