@@ -1,102 +1,106 @@
 Movie Model:
-@Id
-private String id;
-private String name;
-private String poster;
-private String genre;
-private String language;
-private String reviews;
-private String cast;
-private String description;  
-private int rating;
-private int duration;
-private List<MovieEvent> movieEvents;
+        @Id
+	private int id;
+	private String name;
+	private String poster;
+	private String genre;
+	private String language;
+	private String reviews;
+	private String cast;
+	private String description; 
+	private int rating;
+	private int duration;
+	private List<MovieEvent> movieEvents;
 
 Movie Event Model:
-@Id
-private String movieEventId;
-private String movieId;
-private String theatreId;
-private int showCount;
-private Date bookingStartDate;
-private Date bookingEndDate;
-private List<Show> shows;
-private String city;
+        @Id
+	private int movieEventId;
+	private int movieId;
+	private int theatreId;
+	private int showCount;
+	private Date bookingStartDate;
+	private Date bookingEndDate;
+	private List<Show> shows;
+	private String city;
+	private String userName;
 
 Theatre Model:
-@Id
-private String theatreId;
-private String theatreName;
-private String theatreLocation;
-private int capacity;
-private File arenaFile;
-private String userId;
+        @Id
+	private int theatreId;
+	private String theatreName;
+	private String theatreLocation;
+        private int capacity;
+        private String arenaFile;
+        private String userName;
 
 Show Model:
-@Id
-private String showId;
-private int price;
-private int seatRemaining;
-private Date startTime;
-private Date date;
+        @Id
+	private int showId;
+	private int seatRemaining;
+	private int price;
+	private Date startTime;
+	private Date date;
+	private int movieEventId;
 
 Ticketed Event:
-@Id
-public String id;
-public String name;
-public Date date;
-public Date time;
-public String city;
-public String location;
-public String poster;
-public String type;
-public int capacity;
-public int remainingSeats;
-public String description;
-public String price;
-public String performers;
-public String termsAndConditions;
-public String notes;
+        @Id
+	private int id;
+	private String name;
+	private Date date;
+	private Date time;
+	private String city;
+	private String location;
+	private String poster;
+	private String type;
+	private int capacity;
+	private int remainingSeats;
+	private String description;
+	private String price;
+	private String performers;
+	private String termsAndConditions;
+	private String notes;
+	private String userName;
 
 Rsvp model:
-@Id
-    private String id;
-    private String userId;
-    private String name;
-    private Date startDate;
-    private Date startTime;
-    private Date endDate;
-    private Date endTime;
-    private String city;
-    private String location;
-    private String poster;
-    private String type;
-    private String description;
-    private String performers;
-    private String termsAndConditions;
-    private String notes;
-    private int numberOfAttendees;
-    private boolean isCompleted;
-    private List<RsvpInvitation> rsvpInvitation;
+        @Id
+	private int id;
+	private String name;
+	private Date startDate;
+	private Date startTime;
+	private Date endDate;
+	private Date endTime;
+	private String city;
+	private String location;
+	private String poster;
+	private String type;
+	private String description;
+	private String performers;
+	private String termsAndConditions;
+	private String notes;
+	private int numberOfAttendees;
+	private boolean isCompleted;
+	private List<invitation> rsvpInvitation;
+	private String userName;
 
 invitation model:
-@Id
-    private String invitationId;
-    private String EventId;
-    private String inviteeUserName;
-    private String inviteeName;
-    private String inviteeEmail;
-    private String inviteePhoneNo;
-    private boolean status;
+	@Id
+	private int invitationId;
+	private int eventId;
+	private String inviteeUserName;
+	private String inviteeName;
+	private String inviteeEmail;
+	private String inviteePhoneNo;
+	private boolean status;
 
 User Model:
-@Id
-    private String username;
-    private String password;
-    private String fullName;
-    private String contactNo;
-    private String email;
-    private String gender;
-    private String city;
-    private List<Theatre> theatres;
+	@Id
+	private String userName;
+	private String password;
+	private String fullName;
+	private String contactNo;
+	private String email;
+	private String gender;
+	private String city;
+	private List<Theatre> theatres;
+	private List<RSVPEvent> rsvpEvents;
 
