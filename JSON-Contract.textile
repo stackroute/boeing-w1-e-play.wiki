@@ -106,3 +106,23 @@ User Model:
 	private List<RSVPEvent> rsvpEvents;
         private List<MovieEvent> movieEvents;
         private List<TicketedEvent> ticketedEvents;
+
+Layout Model:
+ "row":[
+        {
+          "rowId":"int",   
+          "column":[
+            {
+              "columnId": "int",  
+              "seat":[
+                {
+                  "seatPresent":"boolean",
+                  "seatType":"String",
+                  "seatValue":"String"
+                }
+              ]
+            }
+          ],
+          "rowScreen": "boolean"
+        }
+]
