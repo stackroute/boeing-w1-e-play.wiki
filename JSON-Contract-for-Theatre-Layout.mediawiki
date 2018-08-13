@@ -1,0 +1,21 @@
+{
+  "theatreId": "String",
+  "row":[
+    {
+      "rowId":"int",
+      "column":[
+        {
+          "columnId": "int",
+          "seat":[
+            {
+              "seatPresent":"boolean",
+              "seatType":"String",
+              "seatValue":"String"
+            }
+          ]
+        }
+      ],
+      "rowScreen": "boolean"
+    }
+  ]
+}
